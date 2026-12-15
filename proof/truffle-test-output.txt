@@ -1,0 +1,36 @@
+
+
+
+Using network 'development'.
+
+
+Compiling your contracts...
+===========================
+> Compiling ./contracts/IMEI.sol
+> Artifacts written to /var/folders/b5/1xjy0qxx23vcn_gv9sw0c9740000gn/T/test--83067-WqGWQUm3pnN7
+> Compiled successfully using:
+   - solc: 0.8.0+commit.c7dfd78e.Emscripten.clang
+
+
+  Contract: IMEI
+    reportLostDevice
+      ✔ stores a valid IMEI and emits DeviceReported (38ms)
+      ✔ rejects an IMEI that is not 15 characters (61ms)
+      ✔ rejects an IMEI with a bad Luhn check digit
+      ✔ rejects a duplicate report
+      ✔ known gap: accepts a non-digit character above '9' if the Luhn sum still works out
+    lookup
+      ✔ getLostDevice returns imei, reporter and block timestamp
+      ✔ getLostDevice reverts for an IMEI that was never reported
+      ✔ deviceExists is false for an unknown IMEI
+    delistDevice
+      ✔ removes the device, emits DeviceDelisted, and swap-and-pops the array (108ms)
+      ✔ reverts when delisting an IMEI that does not exist
+      ✔ allows the same IMEI to be reported again after delisting (73ms)
+      ✔ no access control: any address can delist another address's report (43ms)
+    counting
+      ✔ getTotalReportedDevices and getReportedImeis track reports and delists (80ms)
+
+
+  13 passing (737ms)
+

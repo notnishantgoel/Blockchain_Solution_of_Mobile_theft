@@ -1,4 +1,14 @@
 {
+  "name": "imei-blacklist-dapp",
+  "private": true,
+  "scripts": {
+    "chain": "ganache --wallet.deterministic --chain.chainId 1337 --chain.networkId 1337 --server.host 127.0.0.1 --server.port 8545",
+    "compile": "truffle compile",
+    "test": "truffle test",
+    "migrate": "truffle migrate --network development --reset",
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "read-sepolia": "node scripts/read-sepolia.js"
+  },
   "dependencies": {
     "@trufflesuite/eth-json-rpc-middleware": "^4.4.2-1",
     "@trufflesuite/web3-provider-engine": "^15.0.14",
@@ -10,6 +20,9 @@
     "web3": "^4.10.0"
   },
   "devDependencies": {
-    "@truffle/hdwallet-provider": "^2.1.15"
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "ganache": "7.9.2",
+    "solc": "0.8.0",
+    "truffle": "5.11.5"
   }
 }

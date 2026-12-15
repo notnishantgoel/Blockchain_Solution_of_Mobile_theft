@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-15T16:52:11.005Z",
+  "rpc": "https://sepolia.drpc.org",
+  "chainId": 11155111,
+  "contract": "0xfD1223742Dba1F1622166554d983F01396251214",
+  "deployment": {
+    "txHash": "0xe43ee58745a73f1843d69cc799967c4af1b44ef7fe853759f9409e4fd622db3b",
+    "block": 6368059,
+    "blockTimeUTC": "2024-07-24T14:32:36.000Z",
+    "deployer": "0x3ec77148366db11f79c069f677678ed89d33281c",
+    "createdContract": "0xfd1223742dba1f1622166554d983f01396251214",
+    "status": "success"
+  },
+  "bytecode": {
+    "onChainBytes": 5115,
+    "matchesRepoArtifactExactly": true,
+    "matchesRepoArtifactIgnoringMetadata": true
+  },
+  "getTotalReportedDevices": "3",
+  "getReportedImeis": [
+    "301570206282954",
+    "352200783406663",
+    "543236536256443"
+  ],
+  "events": "skipped (set SEPOLIA_LOGS_RPC to an archive RPC to scan DeviceReported/DeviceDelisted logs)"
+}
